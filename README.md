@@ -4,7 +4,7 @@ A clean and beginner-friendly Employee Management System built to understand rea
 
 It focuses on clarity over complexity — simple logic, readable code, and practical features.
 
-## ✨ What This Project Does
+## What This Project Does
 
 - Add new employees
 
@@ -18,7 +18,7 @@ Console-based, lightweight, and fast
 
 Structured for easy understanding and extension
 
-## 🛠 Built With
+## Built With
 
 - Programming Language: C / C++ (edit if needed)
 
@@ -26,7 +26,7 @@ Structured for easy understanding and extension
 
 - Git & GitHub for version control
 
-## 🧠 Why This Exists
+## Why This Exists
 
 This project was built to strengthen my fundamentals in:
 
@@ -42,7 +42,7 @@ This project was built to strengthen my fundamentals in:
 
 It’s intentionally simple so the focus stays on core concepts, not heavy frameworks.
 
-## 🚀 How to Run
+## How to Run
 
 - Clone the repository
 
@@ -55,17 +55,7 @@ It’s intentionally simple so the focus stays on core concepts, not heavy frame
 
 - Follow the menu options in the terminal
 
-## 🔮 What’s Coming Next
-
-- Authentication (admin/user roles)
-
-- Database integration (MySQL / SQLite)
-
-- GUI or web interface
-
-- Better validation and error handling
-
-### 👩‍💻 Author
+### Author
 
 Aarya Dhungana</br>
 CS Student | Backend & AI Explorer</br>
